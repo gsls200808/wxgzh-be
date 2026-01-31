@@ -1,0 +1,20 @@
+# configs/application.yaml
+wechat:
+  token: wechat_token_123456789
+  appid: wxd77887788
+  encoding_aes_key: 6789Cmo7r3E1ldbf6OW0ZqT6y8ZzqxKz8hc3611P1bR
+
+mqtt:
+  broker: tcp://broker.emqx.io:1883
+  device:
+    - deviceName: 设备1
+      deviceId: A1:B2:C3:D4:E5:F4
+    - deviceName: 设备2
+      deviceId: A1:B2:C3:D4:E5:F5
+    - deviceName: 设备3
+      deviceId: A1:B2:C3:D4:E5:F6
+
+admin:
+  openid:
+    - ojL3611Scmjt6789PeQb6PhBRRsQ
+    - ojL3611Scmjt6789PeQb6PhAAAsQ
